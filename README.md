@@ -93,19 +93,9 @@ python -m unittest discover -s tests -v
 - Windows 11 (tested)
 - Python 3.13 (tested)
 
-## Roadmap
-
-- [ ] Multiple custom wallpaper modes
-- [ ] Wallpaper folder rotation
-- [ ] Multi-monitor support
-- [ ] Downloadable Windows installer
 
 ## Author
 
 **Tamanna Das**
 
 [GitHub](https://github.com/tamannadas24)
-
----
-
-WallTime v1.0.0
