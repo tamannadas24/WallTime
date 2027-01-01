@@ -8,7 +8,13 @@ Designed for people who want different desktop environments for studying, workin
 
 ## Dashboard
 
-![WallTime dashboard in dark mode with College and Home wallpaper previews](docs/dashboard.webp)
+### Dark mode
+
+![WallTime dashboard in dark mode](docs/dashboard.webp)
+
+### Light mode
+
+![WallTime dashboard in light mode](docs/dashboard-light.webp)
 
 ## Features
 
