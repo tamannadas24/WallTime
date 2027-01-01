@@ -49,6 +49,10 @@ Both schedules and wallpapers are customizable.
 - PyInstaller
 - Unittest
 
+## Architecture
+
+See [WallTime architecture](docs/architecture.md) for the process design, scheduling logic, local configuration and Windows integration.
+
 ## Installation
 
 ### 1. Clone the repository
@@ -85,6 +89,16 @@ python run_daemon.pyw --setup "C:\Wallpapers\college.jpg" "C:\Wallpapers\home.jp
 python main.py
 ```
 
+### Optional Windows build
+
+From the project folder on Windows, with the virtual environment and dependencies installed, close the dashboard and quit WallTime from its tray menu. Run:
+
+```powershell
+.\Stage4\Build.cmd
+```
+
+The build runs tests, packages the application and creates a desktop shortcut. See [build instructions](Stage4/Readme.txt) for details. Keep the generated application folder together.
+
 ## Testing
 
 The project includes 34 automated tests covering scheduling,
@@ -98,7 +112,6 @@ python -m unittest discover -s tests -v
 
 - Windows 11 (tested)
 - Python 3.13 (tested)
-
 
 ## Author
 
