@@ -1,4 +1,4 @@
-WallTime 1.0.0   |   Tamanna Das
+WallTime   |   Tamanna Das
 Your desktop, in its own time.
 
 BUILD ON WINDOWS
@@ -35,5 +35,5 @@ CHECK BEFORE RELYING ON IT
    quit the tray. Use the original project launcher. Disable startup before
    moving or deleting the build. Recreate any shortcut if you move it.
 
-This is a local build kit. For public releases review dependency licenses,
-include required notices and test on a clean Windows PC before publishing.
+This is a local build kit. Before distributing a built copy, review dependency
+licenses, include required notices and test on a clean Windows PC.
