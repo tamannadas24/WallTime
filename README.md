@@ -6,6 +6,10 @@ WallTime is a lightweight Windows desktop application that automatically switche
 
 Designed for people who want different desktop environments for studying, working and relaxing.
 
+## Dashboard
+
+![WallTime dashboard in dark mode with College and Home wallpaper previews](docs/dashboard.webp)
+
 ## Features
 
 - Automatic wallpaper switching
