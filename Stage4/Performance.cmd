@@ -1,0 +1,3 @@
+@echo off
+powershell.exe -NoProfile -Command "$a=@{}; Get-Process -Name WallTime -ErrorAction SilentlyContinue | ForEach-Object {$a[$_.Id]=$_.CPU}; if(!$a.Count){Write-Host 'Open the packaged WallTime app first.';exit}; $t=[Diagnostics.Stopwatch]::StartNew(); Start-Sleep -Seconds 10; Get-Process -Name WallTime -ErrorAction SilentlyContinue | Where-Object {$a.ContainsKey($_.Id)} | Select-Object Id,MainWindowTitle,@{n='RAM MiB';e={[math]::Round($_.WorkingSet64/1MB,1)}},@{n='CPU percent';e={[math]::Round(100*($_.CPU-$a[$_.Id])/$t.Elapsed.TotalSeconds/[Environment]::ProcessorCount,3)}} | Format-Table -AutoSize"
+pause

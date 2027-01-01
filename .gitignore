@@ -1,0 +1,40 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Build files
+build/
+dist/
+build-*/
+*.exe
+*.spec
+*.pkg
+
+# Personal configuration
+config.json
+*.log
+*.bak
+.env
+
+# Personal wallpapers
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# Previous development documentation
+Stage2.md
+Stage3.md
+
+# Editor settings
+.vscode/
+.idea/
+
+# Windows files
+Thumbs.db
+desktop.ini
